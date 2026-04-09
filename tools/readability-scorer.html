@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Readability Scorer — Free Online Tool | SmartTools</title>
+  <meta name="description" content="Check the readability of any text instantly. Get Flesch-Kincaid grade level, reading time, and improvement tips. Free readability checker, no sign-up.">
+  <meta name="keywords" content="readability checker, flesch kincaid calculator, reading level checker, readability score tool free, text readability analyzer">
+  <link rel="canonical" href="https://yourdomain.com/tools/readability-scorer.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    .score-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin-bottom:20px}
+    .score-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:18px;text-align:center}
+    .score-num{font-size:26px;font-weight:700;letter-spacing:-1px;line-height:1}
+    .score-label{font-size:11px;color:var(--text-3);margin-top:6px;font-weight:600;text-transform:uppercase;letter-spacing:.04em}
+    .grade-bar-wrap{margin:16px 0}
+    .grade-labels{display:flex;justify-content:space-between;font-size:11px;color:var(--text-3);margin-bottom:8px}
+    .grade-bar-bg{height:10px;background:var(--bg-3);border-radius:5px;position:relative}
+   .grade-bar-fill{height:100%;border-radius:5px;transition:width .5s}
+   </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#writing">Writing</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#writing">Writing Tools</a><span>›</span><span>Readability Scorer</span></div>
+<main class="tool-page">
+  <header class="tool-header"><h1>Readability Scorer</h1><p>Instantly check how easy your text is to read. Get Flesch-Kincaid grade level, reading time, and actionable improvement tips for students, writers, and content creators.</p></header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group"><label class="field-label" for="input-text">Paste your text</label><textarea id="input-text" rows="8" placeholder="Paste your essay, article, blog post, or any text here…"></textarea><div class="char-count" id="char-count">0 words</div></div>
+      <div class="btn-generate-wrap"><button class="btn btn-primary" onclick="analyze()">Analyze Readability</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">READABILITY REPORT</span><button class="btn btn-copy" onclick="copyReport()">Copy Report</button></div>
+      <div class="score-grid">
+        <div class="score-card"><div class="score-num" id="grade-num" style="color:var(--accent)">—</div><div class="score-label">Grade level</div><div style="font-size:11px;color:var(--text-3);margin-top:4px" id="grade-desc">—</div></div>
+        <div class="score-card"><div class="score-num" id="flesch-num">—</div><div class="score-label">Flesch score</div><div style="font-size:11px;color:var(--text-3);margin-top:4px" id="flesch-desc">—</div></div>
+        <div class="score-card"><div class="score-num" id="time-num" style="font-size:18px;padding-top:4px">—</div><div class="score-label">Reading time</div></div>
+        <div class="score-card"><div class="score-num" id="words-num">—</div><div class="score-label">Words</div><div style="font-size:11px;color:var(--text-3);margin-top:4px" id="sents-num">—</div></div>
+      </div>
+      <div class="grade-bar-wrap">
+        <div class="grade-labels"><span>Elementary</span><span>Middle school</span><span>High school</span><span>College+</span></div>
+        <div class="grade-bar-bg"><div class="grade-bar-fill" id="grade-bar" style="width:0%"></div><div class="grade-marker" id="grade-marker" style="left:0%"></div></div>
+      </div>
+      <div style="margin-top:18px"><div class="output-label" style="display:block;margin-bottom:10px">SUGGESTIONS</div><ul class="tip-list" id="tips-list"></ul></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>What readability level should I aim for?</h2><p>For blog posts and web content: grade 6–8. News articles: grade 8–10. Academic writing: grade 12+. For maximum reach online, aim for a Flesch score above 60 (grade 7–8). Most popular websites target a reading age of around 13.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="word-counter.html" class="related-card"><span class="related-icon">🔢</span>Word Counter</a><a href="text-summarizer.html" class="related-card"><span class="related-icon">🧠</span>Text Summarizer</a><a href="paragraph-rewriter.html" class="related-card"><span class="related-icon">✏️</span>Paragraph Rewriter</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+document.getElementById('input-text').addEventListener('input',()=>{document.getElementById('char-count').textContent=wordCount(document.getElementById('input-text').value)+' words';});
+function fleschReadingEase(text){const words=text.trim().split(/\s+/).filter(Boolean);const sentences=text.split(/[.!?]+/).filter(s=>s.trim().length>2);const syllables=words.reduce((a,w)=>a+countSyllables(w),0);if(!words.length||!sentences.length)return 0;return Math.max(0,Math.min(100,Math.round(206.835-1.015*(words.length/sentences.length)-84.6*(syllables/words.length))));}
+function gradeDesc(g){if(g<=3)return'Elementary';if(g<=6)return'Middle school';if(g<=9)return'High school';if(g<=12)return'High school senior';if(g<=16)return'College level';return'Post-graduate';}
+function fleschDesc(s){if(s>=90)return'Very easy';if(s>=80)return'Easy';if(s>=70)return'Fairly easy';if(s>=60)return'Standard';if(s>=50)return'Fairly hard';if(s>=30)return'Difficult';return'Very difficult';}
+function gradeColor(g){if(g<=6)return'#16a34a';if(g<=9)return'#2563eb';if(g<=12)return'#f59e0b';return'#ef4444';}
+function analyze(){
+  const text=document.getElementById('input-text').value.trim();
+  if(wordCount(text)<20){alert('Please enter at least 20 words.');return;}
+  const words=text.trim().split(/\s+/).filter(Boolean);
+  const sentences=text.split(/[.!?]+/).filter(s=>s.trim().length>2);
+  const grade=fleschKincaidGrade(text);
+  const flesch=fleschReadingEase(text);
+  const avgWords=Math.round(words.length/Math.max(sentences.length,1));
+  const complexWords=words.filter(w=>countSyllables(w)>=3).length;
+  const complexPct=Math.round(complexWords/words.length*100);
+  const longSents=sentences.filter(s=>s.trim().split(/\s+/).length>25).length;
+  const col=gradeColor(grade);
+  document.getElementById('grade-num').textContent='Grade '+grade;
+  document.getElementById('grade-num').style.color=col;
+  document.getElementById('grade-desc').textContent=gradeDesc(grade);
+  document.getElementById('flesch-num').textContent=flesch;
+  document.getElementById('flesch-desc').textContent=fleschDesc(flesch);
+  document.getElementById('time-num').textContent=readingTime(text);
+  document.getElementById('words-num').textContent=words.length.toLocaleString();
+  document.getElementById('sents-num').textContent=sentences.length+' sentences';
+  const pct=Math.min(100,Math.max(2,((grade-1)/19)*100));
+  document.getElementById('grade-bar').style.cssText=`width:${pct}%;background:${col}`;
+  document.getElementById('grade-marker').style.cssText=`left:${pct}%;background:${col}`;
+  const tips=[];
+  if(avgWords>20)tips.push({i:'⚠️',t:`Average sentence length is ${avgWords} words. Aim for under 20.`});
+  else tips.push({i:'✅',t:`Good sentence length — averaging ${avgWords} words.`});
+  if(complexPct>20)tips.push({i:'⚠️',t:`${complexPct}% of words have 3+ syllables. Try simpler alternatives.`});
+  else tips.push({i:'✅',t:`Low complex word usage (${complexPct}%) — your vocabulary is accessible.`});
+  if(longSents>2)tips.push({i:'⚠️',t:`${longSents} sentences over 25 words. Break these into shorter sentences.`});
+  if(grade>12)tips.push({i:'💡',t:'Your text reads at college level. If writing for a broad audience, simplify.'});
+  if(flesch<50)tips.push({i:'💡',t:'Low Flesch score. Use shorter sentences and more common words.'});
+  if(grade<=8&&flesch>=65)tips.push({i:'✅',t:'Excellent readability! Clear and accessible to a broad audience.'});
+  document.getElementById('tips-list').innerHTML=tips.map(t=>`<li><span>${t.i}</span><span>${t.t}</span></li>`).join('');
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function copyReport(){const r=`Readability Report\n\nGrade Level: ${document.getElementById('grade-num').textContent}\nFlesch Score: ${document.getElementById('flesch-num').textContent}\nReading Time: ${document.getElementById('time-num').textContent}\nWords: ${document.getElementById('words-num').textContent}`;copyToClipboard(r,event.target);}
+</script>
+</body></html>

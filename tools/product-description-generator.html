@@ -1,0 +1,79 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Description Generator — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Generate compelling product descriptions that convert. Free AI product description generator for Amazon, Shopify, Etsy and more — no sign-up required.">
+  <meta name="keywords" content="product description generator, ai product description, shopify product description generator, amazon product description generator free">
+  <link rel="canonical" href="https://yourdomain.com/tools/product-description-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#social">Social</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#social">Social & Content</a><span>›</span><span>Product Description Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header"><h1>Product Description Generator</h1><p>Generate compelling, SEO-friendly product descriptions that convert browsers into buyers. Works for Amazon, Shopify, Etsy, WooCommerce, and any e-commerce platform.</p></header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group"><label class="field-label" for="product-name">Product name</label><input type="text" id="product-name" placeholder="e.g. Wireless Noise-Cancelling Headphones, Organic Face Serum…" maxlength="80"></div>
+      <div class="field-group"><label class="field-label" for="features">Key features (comma separated)</label><textarea id="features" rows="3" placeholder="e.g. 40-hour battery life, premium leather cushions, foldable design, Bluetooth 5.0…"></textarea></div>
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="audience">Target audience</label><select id="audience"><option value="general" selected>General consumers</option><option value="professionals">Professionals</option><option value="parents">Parents</option><option value="fitness">Fitness enthusiasts</option><option value="tech">Tech lovers</option><option value="luxury">Luxury buyers</option></select></div>
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="platform">Platform</label><select id="platform"><option value="general" selected>General / any</option><option value="amazon">Amazon</option><option value="shopify">Shopify</option><option value="etsy">Etsy</option></select></div>
+      </div>
+      <div class="btn-generate-wrap mt-16"><button class="btn btn-primary" onclick="generate()">Generate Description</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">PRODUCT DESCRIPTION</span><div style="display:flex;gap:8px"><button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button><button class="btn btn-copy" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button></div></div>
+      <div class="output-content" id="output-text"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>What makes a great product description?</h2><p>The best product descriptions focus on benefits, not just features. Instead of "40-hour battery," say "power through two full work weeks on a single charge." Know your audience and speak their language. Use sensory words, tell a mini story of the product in use, and always end with social proof or a call to action.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="email-subject-generator.html" class="related-card"><span class="related-icon">📧</span>Email Subjects</a><a href="slogan-generator.html" class="related-card"><span class="related-icon">💡</span>Slogan Generator</a><a href="cold-email-generator.html" class="related-card"><span class="related-icon">📨</span>Cold Email</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const hooks = {
+  general: ['Meet the {product} — designed for people who demand more.','Introducing {product}: where quality meets everyday life.','The {product} you\'ve been waiting for is finally here.'],
+  professionals: ['Built for professionals who don\'t compromise on performance: {product}.','When your work demands the best, {product} delivers.','Engineered for the modern professional: {product}.'],
+  parents: ['Designed with families in mind, {product} makes everyday life easier.','Parents love {product} — and for good reason.','Made for the moments that matter: {product}.'],
+  fitness: ['Push harder, recover faster with {product}.','Engineered for performance: {product} is built to move with you.','Your fitness goals deserve the right tools. Enter: {product}.'],
+  tech: ['Cutting-edge meets practical with the {product}.','For those who love technology that just works: {product}.','The {product} takes everything you love about tech further.'],
+  luxury: ['Crafted for the discerning: {product}.','True luxury is in the details — and {product} has all of them.','Experience the difference that {product} makes.']
+};
+function generate() {
+  const product = document.getElementById('product-name').value.trim() || 'this product';
+  const features = document.getElementById('features').value.trim();
+  const audience = document.getElementById('audience').value;
+  const featureList = features ? features.split(',').map(f => f.trim()).filter(Boolean) : ['premium quality','thoughtful design','lasting durability'];
+  const hook = pickRandom(hooks[audience]||hooks.general,1)[0].replace(/{product}/g, product);
+  const featureSentences = featureList.slice(0,4).map((f,i) => {
+    const intros = ['Featuring','Complete with','Designed with','Built with'];
+    return `${intros[i%intros.length]} ${f}`;
+  });
+  const body = `${featureSentences.join(', ')} — every detail has been considered so you can focus on what matters.`;
+  const cta = ['Order yours today and experience the difference.','Add to your cart and see why customers keep coming back.','Join thousands of happy customers — yours is waiting.'];
+  const desc = `${hook}\n\n${body}\n\n${pickRandom(cta,1)[0]}`;
+  document.getElementById('output-text').textContent = desc;
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>

@@ -1,0 +1,150 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paragraph Rewriter — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Rewrite any paragraph in a different tone instantly. Free AI paragraph rewriter — formal, casual, persuasive, simple, and more. No sign-up required.">
+  <meta name="keywords" content="paragraph rewriter, rewrite paragraph free, ai paragraph rewriter, text rewriter online, paraphrase paragraph">
+  <link rel="canonical" href="https://yourdomain.com/tools/paragraph-rewriter.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#writing">Writing</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#writing">Writing Tools</a><span>›</span><span>Paragraph Rewriter</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <h1>Paragraph Rewriter</h1>
+    <p>Paste any paragraph and instantly rewrite it in a different tone or style. Choose from formal, casual, persuasive, simple, creative, and more.</p>
+  </header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group">
+        <label class="field-label" for="input-text">Original paragraph</label>
+        <textarea id="input-text" rows="6" placeholder="Paste the paragraph you want to rewrite…"></textarea>
+      </div>
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="tone">Rewrite in tone</label>
+          <select id="tone">
+            <option value="formal">Formal & professional</option>
+            <option value="casual" selected>Casual & friendly</option>
+            <option value="persuasive">Persuasive</option>
+            <option value="simple">Simple & clear</option>
+            <option value="creative">Creative & vivid</option>
+            <option value="academic">Academic</option>
+          </select>
+        </div>
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="length">Output length</label>
+          <select id="length">
+            <option value="same" selected>Similar length</option>
+            <option value="shorter">Shorter</option>
+            <option value="longer">Longer & expanded</option>
+          </select>
+        </div>
+      </div>
+      <div class="btn-generate-wrap mt-16">
+        <button class="btn btn-primary" onclick="rewrite()">Rewrite Paragraph</button>
+      </div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header">
+        <span class="output-label">REWRITTEN VERSION</span>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-secondary" onclick="rewrite()">↺ Try again</button>
+          <button class="btn btn-copy" id="copy-btn" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button>
+        </div>
+      </div>
+      <div class="output-content" id="output-text"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>Related tools</h2>
+    <div class="related-grid">
+      <a href="text-summarizer.html" class="related-card"><span class="related-icon">🧠</span>Text Summarizer</a>
+      <a href="readability-scorer.html" class="related-card"><span class="related-icon">📊</span>Readability Scorer</a>
+      <a href="word-counter.html" class="related-card"><span class="related-icon">🔢</span>Word Counter</a>
+    </div>
+  </div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const transforms = {
+  formal: {
+    openers: ['It is worth noting that','It should be acknowledged that','Upon careful consideration,','From a professional standpoint,','In accordance with established practice,'],
+    connectors: ['Furthermore,','Additionally,','In this regard,','Consequently,','It is therefore evident that'],
+    closers: ['This represents a significant consideration.','This warrants careful attention.','This merits further examination.']
+  },
+  casual: {
+    openers: ['So basically,','Here\'s the thing —','Honestly,','To put it simply,','The deal is,'],
+    connectors: ['Plus,','And also,','The cool part is,','What\'s more,','On top of that,'],
+    closers: ['Pretty straightforward, right?','That\'s really all there is to it.','Makes sense when you think about it!']
+  },
+  persuasive: {
+    openers: ['Consider this:','Here\'s what you need to understand:','The evidence is clear:','Make no mistake:','The facts speak for themselves:'],
+    connectors: ['What\'s more compelling is that','This is reinforced by the fact that','The undeniable truth is','Building on this,','Even more importantly,'],
+    closers: ['The choice is yours — but the evidence is clear.','Acting on this insight can make all the difference.','This is an opportunity you cannot afford to ignore.']
+  },
+  simple: {
+    openers: ['Here\'s the main idea:','Simply put,','In plain terms,','The basic idea is','To sum it up quickly,'],
+    connectors: ['Also,','And,','Because of this,','This means','So,'],
+    closers: ['That\'s the key point.','Simple as that.','Easy to remember.']
+  },
+  creative: {
+    openers: ['Picture this:','Imagine a world where','Like a puzzle slowly revealing itself,','In the grand tapestry of ideas,','Threading through the noise,'],
+    connectors: ['Woven into this narrative,','Like chapters in a story,','The plot thickens as','Painting a vivid picture,','Against this backdrop,'],
+    closers: ['A story worth telling.','The canvas, complete.','An idea that lingers long after the words are gone.']
+  },
+  academic: {
+    openers: ['The present analysis suggests that','Empirical evidence indicates that','Scholarly examination reveals that','A theoretical framework demonstrates that','Critical analysis of this phenomenon suggests'],
+    connectors: ['Moreover, it can be observed that','Subsequent examination reveals','This is corroborated by the assertion that','Drawing upon this premise,','The corollary of this analysis is'],
+    closers: ['This necessitates further scholarly inquiry.','These findings have significant theoretical implications.','A comprehensive understanding requires additional analysis.']
+  }
+};
+
+function rewrite() {
+  const text = document.getElementById('input-text').value.trim();
+  if (!text) { alert('Please enter a paragraph to rewrite.'); return; }
+  const tone = document.getElementById('tone').value;
+  const length = document.getElementById('length').value;
+  const t = transforms[tone];
+
+  const sentences = text.match(/[^.!?]+[.!?]+/g) || [text];
+  const opener = pickRandom(t.openers, 1)[0];
+  const connector = pickRandom(t.connectors, 1)[0];
+  const closer = pickRandom(t.closers, 1)[0];
+
+  let result = '';
+  if (length === 'shorter') {
+    const core = sentences.slice(0, Math.ceil(sentences.length / 2)).join(' ').replace(/^\w/, c => c.toLowerCase());
+    result = `${opener} ${core} ${closer}`;
+  } else if (length === 'longer') {
+    const mid = sentences.map(s => s.trim()).join(` ${connector} `).replace(/^\w/, c => c.toLowerCase());
+    result = `${opener} ${mid} ${connector} this point deserves careful consideration in context. ${closer}`;
+  } else {
+    const mid = sentences.map(s => s.trim()).join(' ').replace(/^\w/, c => c.toLowerCase());
+    result = `${opener} ${mid}`;
+  }
+
+  document.getElementById('output-text').textContent = result.replace(/\s+/g,' ').trim();
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>

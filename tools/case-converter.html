@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Converter — Free Online Tool | SmartTools</title>
+  <meta name="description" content="Convert text to uppercase, lowercase, title case, sentence case, camelCase, snake_case, and more. Free instant case converter — no sign-up required.">
+  <meta name="keywords" content="case converter, uppercase converter, lowercase converter, title case converter, camelcase converter, text case changer">
+  <link rel="canonical" href="https://yourdomain.com/tools/case-converter.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    .case-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px;margin-bottom:0}
+    .case-btn{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;cursor:pointer;font-family:var(--font);font-size:13px;font-weight:600;color:var(--text-2);text-align:left;transition:all .15s;line-height:1.3}
+    .case-btn:hover,.case-btn.active{border-color:var(--accent);background:var(--accent-bg);color:var(--accent)}
+    .case-btn span{display:block;font-size:11px;font-weight:400;color:var(--text-3);margin-top:3px}
+    .case-btn.active span{color:#93c5fd}
+   .output-text{font-size:15px;line-height:1.75;color:var(--text);white-space:pre-wrap;word-break:break-word;min-height:80px}
+   </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#writing">Writing</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#writing">Writing Tools</a><span>›</span><span>Case Converter</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <h1>Case Converter</h1>
+    <p>Convert your text to any case format instantly — uppercase, lowercase, title case, sentence case, camelCase, snake_case, and more.</p>
+  </header>
+
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group">
+        <label class="field-label" for="input-text">Your text</label>
+        <textarea id="input-text" rows="5" placeholder="Type or paste your text here…"></textarea>
+      </div>
+      <div class="case-grid">
+        <button class="case-btn active" onclick="convert('upper',this)">UPPERCASE<span>ABC → ABC</span></button>
+        <button class="case-btn" onclick="convert('lower',this)">lowercase<span>ABC → abc</span></button>
+        <button class="case-btn" onclick="convert('title',this)">Title Case<span>hello world → Hello World</span></button>
+        <button class="case-btn" onclick="convert('sentence',this)">Sentence case<span>hello. world → Hello. World</span></button>
+        <button class="case-btn" onclick="convert('camel',this)">camelCase<span>hello world → helloWorld</span></button>
+        <button class="case-btn" onclick="convert('pascal',this)">PascalCase<span>hello world → HelloWorld</span></button>
+        <button class="case-btn" onclick="convert('snake',this)">snake_case<span>hello world → hello_world</span></button>
+        <button class="case-btn" onclick="convert('kebab',this)">kebab-case<span>hello world → hello-world</span></button>
+        <button class="case-btn" onclick="convert('alternate',this)">aLtErNaTe<span>hello → hElLo</span></button>
+        <button class="case-btn" onclick="convert('inverse',this)">iNVERSE<span>Hello → hELLO</span></button>
+      </div>
+    </div>
+    <div class="output-area" id="output-area">
+      <div class="output-header">
+        <span class="output-label" id="case-label">UPPERCASE</span>
+        <button class="btn btn-copy" id="copy-btn" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button>
+      </div>
+      <div class="output-text" id="output-text"></div>
+    </div>
+  </div>
+
+  <div class="seo-section"><h2>When to use each case format</h2>
+    <p>Uppercase is useful for headings, acronyms, and emphasis. Title case is standard for book titles, headlines, and proper nouns. Sentence case is recommended for most body text and UI labels. camelCase and PascalCase are used in programming for variable and class names. snake_case is common in Python and database field names. kebab-case is used in URLs, CSS class names, and file names.</p>
+  </div>
+  <div class="seo-section"><h2>Related tools</h2>
+    <div class="related-grid">
+      <a href="word-counter.html" class="related-card"><span class="related-icon">🔢</span>Word Counter</a>
+      <a href="lorem-ipsum-generator.html" class="related-card"><span class="related-icon">📝</span>Lorem Ipsum</a>
+      <a href="paragraph-rewriter.html" class="related-card"><span class="related-icon">✏️</span>Paragraph Rewriter</a>
+    </div>
+  </div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const input = document.getElementById('input-text');
+let activeCase = 'upper';
+input.addEventListener('input', () => convert(activeCase, null));
+
+const labels = {upper:'UPPERCASE',lower:'LOWERCASE',title:'TITLE CASE',sentence:'SENTENCE CASE',camel:'CAMELCASE',pascal:'PASCALCASE',snake:'SNAKE_CASE',kebab:'KEBAB-CASE',alternate:'aLtErNaTe CaSe',inverse:'INVERSE CASE'};
+
+function convert(type, btn) {
+  activeCase = type;
+  document.querySelectorAll('.case-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  else document.querySelectorAll('.case-btn').forEach(b => { if(b.onclick.toString().includes(`'${type}'`)) b.classList.add('active'); });
+
+  const text = input.value;
+  let result = '';
+  switch(type) {
+    case 'upper': result = text.toUpperCase(); break;
+    case 'lower': result = text.toLowerCase(); break;
+    case 'title': result = toTitleCase(text); break;
+    case 'sentence': result = text.toLowerCase().replace(/(^\s*\w|[.!?]\s*\w)/g, c => c.toUpperCase()); break;
+    case 'camel': result = text.toLowerCase().replace(/[^a-zA-Z0-9]+(.)/g, (_, c) => c.toUpperCase()); break;
+    case 'pascal': result = text.toLowerCase().replace(/(^\w|[^a-zA-Z0-9]+\w)/g, c => c.replace(/[^a-zA-Z0-9]/g,'').toUpperCase()); break;
+    case 'snake': result = text.toLowerCase().replace(/\s+/g,'_').replace(/[^a-z0-9_]/g,''); break;
+    case 'kebab': result = text.toLowerCase().replace(/\s+/g,'-').replace(/[^a-z0-9-]/g,''); break;
+    case 'alternate': result = text.split('').map((c,i) => i%2===0 ? c.toLowerCase() : c.toUpperCase()).join(''); break;
+    case 'inverse': result = text.split('').map(c => c === c.toUpperCase() ? c.toLowerCase() : c.toUpperCase()).join(''); break;
+  }
+  document.getElementById('output-text').textContent = result || '';
+  document.getElementById('case-label').textContent = labels[type];
+}
+convert('upper', document.querySelector('.case-btn'));
+</script>
+</body></html>

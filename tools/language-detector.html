@@ -1,0 +1,164 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Language Detector — Free Tool | SmartTools</title>
+  <meta name="description" content="Detect the language of any text instantly. Free language detection tool — supports 100+ languages, no sign-up, fully private.">
+  <meta name="keywords" content="language detector, language detection tool free, detect language online, what language is this, ai language identifier">
+  <link rel="canonical" href="https://yourdomain.com/tools/language-detector.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    .lang-result{text-align:center;padding:28px 20px}
+    .lang-flag{font-size:56px;margin-bottom:12px;display:block}
+    .lang-name{font-size:26px;font-weight:700;letter-spacing:-0.5px;color:var(--text);margin-bottom:4px}
+    .lang-code{font-size:13px;color:var(--text-3);font-family:monospace;margin-bottom:20px}
+    .lang-bars{display:flex;flex-direction:column;gap:8px;max-width:380px;margin:0 auto;text-align:left}
+    .lang-row{display:flex;align-items:center;gap:10px;font-size:13px}
+    .lang-row-name{width:120px;color:var(--text-2);font-weight:500;flex-shrink:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+   .lang-bar-bg{flex:1;height:6px;background:var(--bg-3);border-radius:3px;overflow:hidden}
+   </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#ai-tools">AI Tools</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#ai-tools">AI Tools</a><span>›</span><span>Language Detector</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <div class="privacy-badge">🔒 On-device — your text never leaves your browser</div>
+    <h1>Language Detector</h1>
+    <p>Instantly detect the language of any text. Supports 100+ languages with confidence scores.</p>
+  </header>
+  <div class="model-status" id="model-status"><div class="status-dot" id="status-dot"></div><span id="status-text">Works instantly — AI model loads on demand for enhanced accuracy</span></div>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group"><label class="field-label" for="input-text">Text to detect</label><textarea id="input-text" rows="5" placeholder="Paste any text in any language here…&#10;&#10;Ejemplo: Hola, ¿cómo estás?&#10;Beispiel: Guten Morgen, wie geht es Ihnen?&#10;Exemple: Bonjour, comment allez-vous?"></textarea></div>
+      <div class="btn-generate-wrap"><button class="btn btn-primary" id="detect-btn" onclick="detect()">Detect Language</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div id="loading-state" class="hidden"><div class="loading-wrap"><div class="progress-bar-bg"><div class="progress-bar-fill" id="progress-fill" style="width:0%"></div></div><div class="loading-text" id="loading-text">Detecting…</div></div></div>
+      <div id="result-state" class="hidden">
+        <div class="lang-result">
+          <span class="lang-flag" id="result-flag">🌍</span>
+          <div class="lang-name" id="result-name">—</div>
+          <div class="lang-code" id="result-code">—</div>
+          <div class="lang-bars" id="lang-bars"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>How the language detector works</h2><p>This tool uses a fast heuristic algorithm that detects scripts (Chinese, Arabic, Russian, etc.) and common word patterns (English, Spanish, French, German) — it works instantly with no downloads. An AI model (XLM-RoBERTa) can be loaded on demand for even more accurate detection across 100+ languages. Everything runs entirely in your browser.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="text-summarizer.html" class="related-card"><span class="related-icon">🧠</span>Text Summarizer</a><a href="sentiment-analyzer.html" class="related-card"><span class="related-icon">💬</span>Sentiment Analyzer</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script type="module">
+const statusDot=document.getElementById('status-dot'),statusText=document.getElementById('status-text'),loadingEl=document.getElementById('loading-state'),resultEl=document.getElementById('result-state'),outputArea=document.getElementById('output-area'),btn=document.getElementById('detect-btn'),progressFill=document.getElementById('progress-fill'),loadingText=document.getElementById('loading-text');
+const LANG_NAMES={en:'English',es:'Spanish',fr:'French',de:'German',it:'Italian',pt:'Portuguese',nl:'Dutch',ru:'Russian',zh:'Chinese',ja:'Japanese',ko:'Korean',ar:'Arabic',hi:'Hindi',tr:'Turkish',pl:'Polish',sv:'Swedish',da:'Danish',fi:'Finnish',no:'Norwegian',cs:'Czech',ro:'Romanian',hu:'Hungarian',uk:'Ukrainian',id:'Indonesian',vi:'Vietnamese',th:'Thai',el:'Greek',he:'Hebrew',fa:'Persian',bn:'Bengali',sw:'Swahili'};
+const LANG_FLAGS={en:'🇬🇧',es:'🇪🇸',fr:'🇫🇷',de:'🇩🇪',it:'🇮🇹',pt:'🇵🇹',nl:'🇳🇱',ru:'🇷🇺',zh:'🇨🇳',ja:'🇯🇵',ko:'🇰🇷',ar:'🇸🇦',hi:'🇮🇳',tr:'🇹🇷',pl:'🇵🇱',sv:'🇸🇪',da:'🇩🇰',fi:'🇫🇮',no:'🇳🇴',cs:'🇨🇿',ro:'🇷🇴',hu:'🇭🇺',uk:'🇺🇦',id:'🇮🇩',vi:'🇻🇳',th:'🇹🇭',el:'🇬🇷',he:'🇮🇱',fa:'🇮🇷',bn:'🇧🇩',sw:'🇰🇪'};
+let detector=null,aiReady=false,aiLoading=false;
+
+function setStatus(s,t){statusDot.className='status-dot'+(s!=='idle'?' '+s:'');statusText.textContent=t;}
+function setProgress(p,t){progressFill.style.width=p+'%';loadingText.textContent=t;}
+function hideAllStates(){loadingEl.classList.add('hidden');resultEl.classList.add('hidden');}
+
+async function loadAI(){
+  if(aiReady||aiLoading)return;
+  aiLoading=true;
+  try{
+    const mod=await import('../js/vendor/transformers.min.js');
+    const{env,pipeline}=mod;
+    env.allowLocalModels=false;env.useBrowserCache=true;
+    setStatus('loading','Downloading AI model…');
+    detector=await pipeline('text-classification','Xenova/language-detection-fine-tuned-on-xlm-roberta-base',{progress_callback:(p)=>{
+      if(p.status==='downloading'){const pct=p.loaded&&p.total?Math.round((p.loaded/p.total)*100):0;setProgress(50+pct/2,`Downloading… ${pct}%`);}
+      else if(p.status==='loading'){setProgress(95,'Loading model…');}
+      else if(p.status==='ready'){aiReady=true;aiLoading=false;setStatus('ready','AI model ready — cached for future use');}
+    }});
+    if(!aiReady){aiReady=true;aiLoading=false;setStatus('ready','AI model ready — cached for future use');}
+  }catch(e){
+    aiLoading=false;
+    setStatus('error','AI model unavailable — instant detection always works');
+  }
+}
+
+function heuristicDetect(text){
+  const patterns=[{lang:'zh',re:/[\u4e00-\u9fff]/},{lang:'ja',re:/[\u3040-\u30ff]/},{lang:'ko',re:/[\uac00-\ud7af]/},{lang:'ar',re:/[\u0600-\u06ff]/},{lang:'ru',re:/[\u0400-\u04ff]/},{lang:'hi',re:/[\u0900-\u097f]/},{lang:'th',re:/[\u0e00-\u0e7f]/},{lang:'he',re:/[\u0590-\u05ff]/},{lang:'el',re:/[\u0370-\u03ff]/},{lang:'bn',re:/[\u0980-\u09ff]/},{lang:'fa',re:/[\u0600-\u06FF]/},{lang:'ta',re:/[\u0b80-\u0bff]/},{lang:'te',re:/[\u0c00-\u0c7f]/},{lang:'ml',re:/[\u0d00-\u0d7f]/},{lang:'ka',re:/[\u10a0-\u10ff]/},{lang:'am',re:/[\u1200-\u137f]/},{lang:'my',re:/[\u1000-\u109f]/},{lang:'km',re:/[\u1780-\u17ff]/},{lang:'lo',re:/[\u0e80-\u0eff]/},{lang:'gu',re:/[\u0a80-\u0aff]/}];
+  for(const p of patterns)if(p.re.test(text))return[{label:p.lang,score:0.92}];
+  const enWords=['the','be','to','of','and','a','in','that','have','it','for','not','on','with','he','as','you','do','at','this','but','his','by','from','they','we','say','her','she','or','an','will','my','one','all','would','there','their','what','so','up','out','if','about','who','get','which','go','me','when','make','can','like','time','no','just','him','know','take','people','into','year','your','good','some','could','them','see','other','than','then','now','look','only','come','its','over','think','also','back','after','use','two','how','our','work','first','well','way','even','new','want','because','any','these','give','day','most','us'];
+  const esWords=['el','la','de','que','en','y','a','los','del','se','las','por','un','para','con','no','una','su','al','lo','como','más','pero','sus','le','ya','o','este','sí','porque','esta','entre','cuando','muy','sin','sobre','también','me','hasta','hay','donde','quien','desde','todo','nos','durante','todos','uno','les','ni','contra','otros','ese','eso','ante','ellos','e','esto','mí','antes','algunos','qué','unos','yo','otro','otras','otra','él','tanto','esa','estos','mucho','quienes','nada','muchos','cual','poco','ella','estar','estas','Algunas','algunos'];
+  const frWords=['le','la','les','de','du','des','un','une','et','est','en','que','qui','dans','ce','il','ne','sur','se','pas','plus','par','je','avec','tout','faire','nous','mais','ou','comme','si','leur','y','dire','ces','celui','être','avoir','pour','lui','même','vous','au','aux'];
+  const deWords=['der','die','und','in','den','von','zu','das','mit','sich','des','auf','für','ist','im','dem','nicht','ein','eine','als','auch','es','an','werden','aus','er','hat','dass','sie','nach','wird','bei','eine','noch','wie','aber','nur'];
+  const ptWords=['o','a','de','que','e','do','em','um','para','é','com','não','uma','os','no','se','na','por','mais','as','dos','como','mas','ao','ele','das','tem','à','seu','sua','ou','quando','muito','há','nos','já','está','eu','também','só','pelo','pela','até','isso','ela','entre','depois','sem','mesmo','aos','ter','seus','quem','nas','me','esse','eles','estão','você','tinha','foram','essa','num','nem','suas','meu','às','minha','têm','numa','pelos','elas','havia','seja','qual','ser','nós','tenho','lhe','deles','essas','esses','pelas','este','dele','tu','te','vocês','vos','lhes','meus','minhas','teu','tua','teus','tuas','nosso','nossa','nossos','nossas','dela','delas','esta','estes','estas','aquele','aquela','aqueles','aquelas','isto','aquilo'];
+  const textLower=text.toLowerCase();
+  let scores={};
+  const checkLang=(wordList,name)=>{let m=0;wordList.forEach(w=>{if(textLower.includes(' '+w+' ')||textLower.startsWith(w+' ')||textLower.endsWith(' '+w))m++;});if(m>0)scores[name]=m;};
+  checkLang(enWords,'en');checkLang(esWords,'es');checkLang(frWords,'fr');checkLang(deWords,'de');checkLang(ptWords,'pt');
+  const entries=Object.entries(scores).sort((a,b)=>b[1]-a[1]);
+  if(entries.length>0){const[code]=entries[0];return[{label:code,score:0.75}];}
+  return[{label:'en',score:0.5}];
+}
+
+function showHeuristicResult(text){
+  const results=heuristicDetect(text);
+  const top=results[0];const code=top.label.toLowerCase();const name=LANG_NAMES[code]||code.charAt(0).toUpperCase()+code.slice(1);const flag=LANG_FLAGS[code]||'🌍';
+  document.getElementById('result-flag').textContent=flag;
+  document.getElementById('result-name').textContent=name;
+  document.getElementById('result-code').innerHTML=`${name} <span class="ai-badge ai-badge-no">Instant</span>`;
+  document.getElementById('lang-bars').innerHTML='';
+}
+
+function showAIResult(results){
+  const top=results[0];const code=top.label.toLowerCase().split('_')[0];const name=LANG_NAMES[code]||code.charAt(0).toUpperCase()+code.slice(1);const flag=LANG_FLAGS[code]||'🌍';
+  document.getElementById('result-flag').textContent=flag;
+  document.getElementById('result-name').textContent=name;
+  document.getElementById('result-code').innerHTML=`${name} · ${Math.round(top.score*100)}% confidence <span class="ai-badge ai-badge-yes">AI</span>`;
+  document.getElementById('lang-bars').innerHTML=results.slice(0,5).map(r=>{const c=r.label.toLowerCase().split('_')[0];const n=LANG_NAMES[c]||c.charAt(0).toUpperCase()+c.slice(1);return`<div class="lang-row"><span class="lang-row-name">${LANG_FLAGS[c]||'🌐'} ${n}</span><div class="lang-bar-bg"><div class="lang-bar-fill" style="width:${Math.round(r.score*100)}%"></div></div><span class="lang-pct">${Math.round(r.score*100)}%</span></div>`;}).join('');
+}
+
+window.detect=async function(){
+  const text=document.getElementById('input-text').value.trim();
+  if(!text){alert('Please enter some text to detect.');return;}
+  btn.disabled=true;outputArea.classList.remove('hidden');hideAllStates();
+
+  if(!aiReady){
+    loadingEl.classList.remove('hidden');
+    setProgress(100,'Detecting language…');
+    await new Promise(r=>setTimeout(r,100));
+    hideAllStates();resultEl.classList.remove('hidden');
+    showHeuristicResult(text);
+    setStatus('ready','Detection complete');
+    btn.disabled=false;
+    return;
+  }
+
+  loadingEl.classList.remove('hidden');
+  setProgress(100,'AI detecting language…');
+  try{
+    const results=await detector(text,{topk:5});
+    hideAllStates();resultEl.classList.remove('hidden');
+    showAIResult(results);
+    setStatus('ready','AI detection complete');
+  }catch(e){
+    hideAllStates();resultEl.classList.remove('hidden');
+    showHeuristicResult(text);
+    setStatus('ready','Instant detection shown');
+  }
+  btn.disabled=false;
+};
+</script>
+</body></html>

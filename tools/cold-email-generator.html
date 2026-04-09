@@ -1,0 +1,78 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cold Email Generator — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Write personalized cold outreach emails that get replies. Free AI cold email generator for sales, partnerships, and networking — no sign-up required.">
+  <meta name="keywords" content="cold email generator, ai cold email generator free, sales email template generator, outreach email generator, cold email examples">
+  <link rel="canonical" href="https://yourdomain.com/tools/cold-email-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#social">Social</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#social">Social & Content</a><span>›</span><span>Cold Email Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header"><h1>Cold Email Generator</h1><p>Write personalized, professional cold outreach emails that actually get replies. Enter a few details and get a ready-to-send email in seconds.</p></header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="sender-name">Your name</label><input type="text" id="sender-name" placeholder="Your first name"></div>
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="recipient-name">Recipient's name</label><input type="text" id="recipient-name" placeholder="Their first name"></div>
+      </div>
+      <div class="field-group mt-16"><label class="field-label" for="goal">What's the goal of this email?</label><input type="text" id="goal" placeholder="e.g. book a discovery call, explore a partnership, pitch my service, get feedback…" maxlength="100"></div>
+      <div class="field-group"><label class="field-label" for="value">What value are you offering?</label><input type="text" id="value" placeholder="e.g. I help SaaS companies reduce churn by 20%, I design landing pages that convert…" maxlength="120"></div>
+      <div class="field-group"><label class="field-label" for="tone">Tone</label><select id="tone"><option value="professional" selected>Professional</option><option value="casual">Casual & direct</option><option value="bold">Bold & confident</option></select></div>
+      <div class="btn-generate-wrap"><button class="btn btn-primary" onclick="generate()">Generate Cold Email</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">YOUR COLD EMAIL</span><div style="display:flex;gap:8px"><button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button><button class="btn btn-copy" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button></div></div>
+      <div class="output-content" id="output-text"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>Cold email best practices</h2><p>The best cold emails are short (under 150 words), personalised to the recipient, focused on their interests not yours, and have a single clear call to action. Don't try to close a deal in one email — just get a reply. A good subject line and first sentence are everything: if those don't hook them, the rest won't be read.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="email-subject-generator.html" class="related-card"><span class="related-icon">📧</span>Email Subjects</a><a href="product-description-generator.html" class="related-card"><span class="related-icon">🛍️</span>Product Descriptions</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const openers = {
+  professional: ['I came across your work and wanted to reach out directly.','I noticed {recipient} and wanted to introduce myself briefly.','I\'ll keep this short — I think there\'s a genuine opportunity here for both of us.'],
+  casual: ['Hey {recipient} — quick one from me.','{recipient} — I\'ll get straight to the point.','Hope this finds you well. I wanted to reach out directly.'],
+  bold: ['{recipient} — I\'m going to be direct.','I have something specific in mind for {recipient}.','I don\'t waste people\'s time, so I\'ll keep this sharp.']
+};
+const ctaLines = {
+  professional: ['Would you be open to a 15-minute call this week to explore this further?','I\'d love to learn more about your current priorities — would a brief call make sense?'],
+  casual: ['Worth a quick chat? Happy to work around your schedule.','Any chance we could jump on a 15-min call? Totally flexible on timing.'],
+  bold: ['I\'d like 15 minutes of your time. Are you free this week?','Let\'s talk. 15 minutes, no fluff. What works for you?']
+};
+function generate() {
+  const sender = document.getElementById('sender-name').value.trim() || 'Alex';
+  const recipient = document.getElementById('recipient-name').value.trim() || 'there';
+  const goal = document.getElementById('goal').value.trim() || 'connect and explore a potential opportunity';
+  const value = document.getElementById('value').value.trim() || 'help you achieve better results';
+  const tone = document.getElementById('tone').value;
+  const opener = pickRandom(openers[tone],1)[0].replace(/{recipient}/g, recipient);
+  const cta = pickRandom(ctaLines[tone],1)[0];
+  const email = `Subject: Quick idea for ${recipient}\n\nHi ${recipient},\n\n${opener}\n\nI reach out because I want to ${goal}. Specifically, I ${value} — and based on what I know of your work, I think there could be a real fit here.\n\n${cta}\n\nBest,\n${sender}`;
+  document.getElementById('output-text').textContent = email;
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>

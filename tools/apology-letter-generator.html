@@ -1,0 +1,126 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apology Letter Generator — Free Tool | SmartTools</title>
+  <meta name="description" content="Generate a sincere, heartfelt apology letter instantly. Free apology letter generator for personal and professional situations — no sign-up required.">
+  <meta name="keywords" content="apology letter generator, how to write apology letter, sorry letter generator, apology email generator free">
+  <link rel="canonical" href="https://yourdomain.com/tools/apology-letter-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#writing">Writing</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#writing">Writing Tools</a><span>›</span><span>Apology Letter Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <h1>Apology Letter Generator</h1>
+    <p>Generate a sincere, well-written apology letter in seconds. Works for personal relationships, professional situations, customer service, and more.</p>
+  </header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group">
+        <label class="field-label" for="recipient">Who is the letter to?</label>
+        <input type="text" id="recipient" placeholder="e.g. my manager, a close friend, a customer…" maxlength="60">
+      </div>
+      <div class="field-group">
+        <label class="field-label" for="reason">What are you apologizing for?</label>
+        <textarea id="reason" rows="3" placeholder="e.g. missing an important deadline, saying something hurtful, a delayed response…"></textarea>
+      </div>
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="tone">Tone</label>
+          <select id="tone">
+            <option value="sincere" selected>Sincere & heartfelt</option>
+            <option value="professional">Professional & formal</option>
+            <option value="casual">Casual & personal</option>
+          </select>
+        </div>
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="length">Length</label>
+          <select id="length">
+            <option value="short">Short (2 paragraphs)</option>
+            <option value="medium" selected>Medium (3 paragraphs)</option>
+            <option value="long">Long (4 paragraphs)</option>
+          </select>
+        </div>
+      </div>
+      <div class="btn-generate-wrap mt-16">
+        <button class="btn btn-primary" onclick="generate()">Generate Apology Letter</button>
+      </div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header">
+        <span class="output-label">YOUR APOLOGY LETTER</span>
+        <div style="display:flex;gap:8px">
+          <button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button>
+          <button class="btn btn-copy" id="copy-btn" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button>
+        </div>
+      </div>
+      <div class="output-content" id="output-text"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>What makes a good apology letter?</h2>
+    <p>A genuine apology acknowledges the specific thing you did wrong, expresses sincere regret without making excuses, and outlines what you'll do differently in the future. Avoid vague phrases like "I'm sorry if you were offended" — own the mistake clearly. Keep it focused on the other person's feelings, not your own guilt.</p>
+  </div>
+  <div class="seo-section"><h2>Related tools</h2>
+    <div class="related-grid">
+      <a href="resignation-letter-generator.html" class="related-card"><span class="related-icon">📄</span>Resignation Letter</a>
+      <a href="cover-letter-generator.html" class="related-card"><span class="related-icon">📋</span>Cover Letter</a>
+      <a href="cold-email-generator.html" class="related-card"><span class="related-icon">📨</span>Cold Email</a>
+    </div>
+  </div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const openings = {
+  sincere: ['I am writing to sincerely apologize for','I want to express my heartfelt apologies for','Please allow me to sincerely apologize for','I owe you a genuine apology for'],
+  professional: ['I am writing to formally apologize for','I would like to extend my professional apologies regarding','Please accept my sincere apologies for','I wish to formally address and apologize for'],
+  casual: ['I just wanted to say I\'m really sorry for','Hey — I owe you an apology for','I\'ve been thinking about it and I\'m truly sorry for','I need to apologize, and I mean it — for']
+};
+const middles = {
+  sincere: ['I fully understand how this affected you, and I take complete responsibility. There are no excuses for my actions, and I genuinely regret the impact this had on you.','I recognise that my actions caused you real hurt, and that is something I carry with me. You deserved better, and I failed to deliver that.'],
+  professional: ['I understand this fell short of the standard you rightfully expected, and I take full accountability for this lapse. Rest assured this is not reflective of my commitment to our working relationship.','This was entirely my oversight, and I want to be clear that I take full responsibility. I understand the impact this may have had and I am committed to rectifying the situation.'],
+  casual: ['I know this probably hurt, and I hate that I made you feel that way. You didn\'t deserve that from me.','I\'ve been thinking about it a lot and I genuinely feel terrible. You\'re important to me and I dropped the ball.']
+};
+const closings = {
+  sincere: ['Going forward, I am committed to doing better and ensuring this does not happen again. I value our relationship deeply and I hope, in time, we can move past this.','I am taking active steps to make sure this situation is not repeated. I hope you can find it in your heart to forgive me, though I understand if that takes time.'],
+  professional: ['I have taken steps to prevent this from recurring and I am committed to maintaining the professional standard you deserve. Thank you for your understanding.','Please know that I have already put measures in place to ensure this does not happen again. I remain committed to delivering the highest standard of work going forward.'],
+  casual: ['I\'m going to do better — that\'s a promise. Thanks for being patient with me, and I hope we\'re good.','I really value what we have and I\'m committed to not letting you down again. Thanks for hearing me out.']
+};
+function generate() {
+  const recipient = document.getElementById('recipient').value.trim() || 'you';
+  const reason = document.getElementById('reason').value.trim() || 'my recent actions';
+  const tone = document.getElementById('tone').value;
+  const length = document.getElementById('length').value;
+  const salutation = tone === 'professional' ? `Dear ${capitalize(recipient)},` : tone === 'casual' ? `Hey ${capitalize(recipient)},` : `Dear ${capitalize(recipient)},`;
+  const opening = pickRandom(openings[tone], 1)[0];
+  const middle = pickRandom(middles[tone], 1)[0];
+  const closing = pickRandom(closings[tone], 1)[0];
+  const sign = tone === 'professional' ? 'Yours sincerely,' : tone === 'casual' ? 'Sorry again,' : 'With sincere apologies,';
+  let letter = `${salutation}\n\n${opening} ${reason}.\n\n${middle}`;
+  if (length !== 'short') letter += `\n\n${closing}`;
+  if (length === 'long') letter += `\n\nI understand that words alone may not be enough, and I am prepared to do whatever is necessary to make things right. Please don't hesitate to let me know how I can best address this.`;
+  letter += `\n\n${sign}\n[Your name]`;
+  document.getElementById('output-text').textContent = letter;
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>

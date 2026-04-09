@@ -1,0 +1,152 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Subject Line Generator — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Generate high open-rate email subject lines instantly. Free AI email subject line generator — get 15 ideas for any campaign, no sign-up required.">
+  <meta name="keywords" content="email subject line generator, email subject line ideas, ai email subject generator, best email subject lines, email open rate">
+  <link rel="canonical" href="https://yourdomain.com/tools/email-subject-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    .subject-item{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin-bottom:8px;cursor:pointer;transition:all .15s;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .subject-item:hover{border-color:var(--accent);box-shadow:0 2px 8px rgba(42,92,255,.1)}
+    .subject-text{font-size:14px;font-weight:500;color:var(--text);flex:1;line-height:1.4}
+    .subject-meta{display:flex;align-items:center;gap:8px;flex-shrink:0}
+    .subject-len{font-size:11px;color:var(--text-3)}
+    .subject-type{font-size:10px;padding:2px 7px;border-radius:20px;font-weight:600}
+    .type-urgency{background:#fef2f2;color:#dc2626}
+   .type-curiosity{background:#fdf4ff;color:#7c3aed}
+   </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#social">Social</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#social">Social & Content</a><span>›</span><span>Email Subject Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <h1>Email Subject Line Generator</h1>
+    <p>Generate 15 high open-rate email subject lines for any campaign or newsletter. Covers every proven subject line formula — curiosity, urgency, benefit, personal, and more.</p>
+  </header>
+
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group">
+        <label class="field-label" for="topic">Email topic or offer</label>
+        <input type="text" id="topic" placeholder="e.g. 50% off sale, new blog post, product launch, webinar invite…" maxlength="80">
+      </div>
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="audience">Audience</label>
+          <select id="audience">
+            <option value="general" selected>General / subscribers</option>
+            <option value="customers">Existing customers</option>
+            <option value="leads">Leads / prospects</option>
+            <option value="b2b">B2B professionals</option>
+            <option value="ecommerce">Online shoppers</option>
+          </select>
+        </div>
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="tone">Tone</label>
+          <select id="tone">
+            <option value="professional">Professional</option>
+            <option value="casual" selected>Casual & friendly</option>
+            <option value="urgent">Urgent</option>
+            <option value="playful">Playful</option>
+          </select>
+        </div>
+      </div>
+      <div class="btn-generate-wrap mt-16">
+        <button class="btn btn-primary" onclick="generate()">Generate Subject Lines</button>
+      </div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header">
+        <span class="output-label">15 SUBJECT LINE IDEAS</span>
+        <button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button>
+      </div>
+      <div id="subjects-list"></div>
+      <p style="font-size:12px;color:var(--text-3);margin-top:10px">Click any subject line to copy it. Ideal length: 30–50 characters.</p>
+    </div>
+  </div>
+
+  <div class="seo-section"><h2>What makes a great email subject line?</h2>
+    <p>The best email subject lines are specific, create curiosity or urgency, and are under 50 characters so they don't get cut off on mobile. Personalisation (using the reader's name or referencing their behaviour) consistently outperforms generic subject lines. Numbers and specific figures ("Save 37%" vs "Save more") also improve open rates significantly.</p>
+    <p>Avoid spam trigger words like "FREE!!!", excessive caps, and misleading subject lines — these hurt deliverability and damage trust.</p>
+  </div>
+  <div class="seo-section"><h2>Related tools</h2>
+    <div class="related-grid">
+      <a href="cold-email-generator.html" class="related-card"><span class="related-icon">📨</span>Cold Email Generator</a>
+      <a href="instagram-bio-generator.html" class="related-card"><span class="related-icon">📸</span>Instagram Bio</a>
+      <a href="product-description-generator.html" class="related-card"><span class="related-icon">🛍️</span>Product Descriptions</a>
+    </div>
+  </div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+function generate() {
+  const topic = document.getElementById('topic').value.trim() || 'our latest update';
+  const tone = document.getElementById('tone').value;
+  const audience = document.getElementById('audience').value;
+
+  const t = capitalize(topic);
+  const templates = [
+    { text: `Don't miss: ${t}`, type: 'urgency' },
+    { text: `Everything you need to know about ${topic}`, type: 'benefit' },
+    { text: `Have you heard about ${topic}?`, type: 'question' },
+    { text: `${t} — here's what changed`, type: 'curiosity' },
+    { text: `3 things you didn't know about ${topic}`, type: 'number' },
+    { text: `Your guide to ${topic} (inside)`, type: 'benefit' },
+    { text: `We need to talk about ${topic}`, type: 'curiosity' },
+    { text: `Last chance: ${t}`, type: 'urgency' },
+    { text: `How to get the most out of ${topic}`, type: 'benefit' },
+    { text: `Quick question about ${topic}`, type: 'personal' },
+    { text: `This changed how we think about ${topic}`, type: 'curiosity' },
+    { text: `5 reasons ${topic} matters right now`, type: 'number' },
+    { text: `Is ${topic} right for you?`, type: 'question' },
+    { text: `What nobody tells you about ${topic}`, type: 'curiosity' },
+    { text: `Re: ${t}`, type: 'personal' },
+    { text: `Just dropped: ${t}`, type: 'urgency' },
+    { text: `The truth about ${topic}`, type: 'curiosity' },
+    { text: `Here's your ${topic} breakdown`, type: 'benefit' },
+    { text: `You asked, we answered — ${topic}`, type: 'personal' },
+    { text: `Your ${topic} starts here`, type: 'benefit' },
+  ];
+
+  const typeLabels = { urgency: 'Urgency', curiosity: 'Curiosity', benefit: 'Benefit', personal: 'Personal', question: 'Question', number: 'Numbers' };
+
+  const selected = shuffle(templates).slice(0, 15);
+  const list = document.getElementById('subjects-list');
+  list.innerHTML = selected.map(s => {
+    const len = s.text.length;
+    const lenColor = len > 60 ? '#ef4444' : len > 50 ? '#d97706' : '#16a34a';
+    return `<div class="subject-item" onclick="copyToClipboard('${s.text.replace(/'/g,"\\'")}', this)">
+      <span class="subject-text">${s.text}</span>
+      <div class="subject-meta">
+        <span class="subject-len" style="color:${lenColor}">${len} chars</span>
+        <span class="subject-type type-${s.type}">${typeLabels[s.type]}</span>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+document.getElementById('topic').addEventListener('keydown', e => { if(e.key==='Enter') generate(); });
+</script>
+</body></html>

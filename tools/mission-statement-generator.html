@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mission Statement Generator — Free Tool | SmartTools</title>
+  <meta name="description" content="Write a clear, inspiring company mission statement in minutes. Free AI mission statement generator — no sign-up required.">
+  <meta name="keywords" content="mission statement generator, company mission statement examples, ai mission statement generator free, how to write mission statement">
+  <link rel="canonical" href="https://yourdomain.com/tools/mission-statement-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#business">Business</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#business">Business Tools</a><span>›</span><span>Mission Statement Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header"><h1>Mission Statement Generator</h1><p>Write a clear, inspiring company mission statement that defines your purpose. Answer three simple questions and get a polished statement in seconds.</p></header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group"><label class="field-label" for="company">Company or organisation name</label><input type="text" id="company" placeholder="e.g. GreenMind, TechForGood…" maxlength="60"></div>
+      <div class="field-group"><label class="field-label" for="what">What does your company do?</label><input type="text" id="what" placeholder="e.g. provide affordable legal advice, build sustainable packaging, teach coding to kids…" maxlength="120"></div>
+      <div class="field-group"><label class="field-label" for="who">Who do you serve?</label><input type="text" id="who" placeholder="e.g. small businesses, underserved communities, working parents, students…" maxlength="80"></div>
+      <div class="field-group"><label class="field-label" for="impact">What impact do you want to make?</label><input type="text" id="impact" placeholder="e.g. make the world more equitable, reduce plastic waste, close the skills gap…" maxlength="100"></div>
+      <div class="btn-generate-wrap"><button class="btn btn-primary" onclick="generate()">Generate Mission Statement</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">YOUR MISSION STATEMENT</span><div style="display:flex;gap:8px"><button class="btn btn-secondary" onclick="generate()">↺ Try again</button><button class="btn btn-copy" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button></div></div>
+      <div class="output-content" id="output-text"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>What is a mission statement?</h2><p>A mission statement is a short, clear declaration of a company's purpose — what it does, who it serves, and why it exists. It's different from a vision statement (which describes the future) — a mission statement describes the present purpose. The best mission statements are memorable, specific, and inspiring without being vague.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="slogan-generator.html" class="related-card"><span class="related-icon">💡</span>Slogan Generator</a><a href="business-name-generator.html" class="related-card"><span class="related-icon">🏢</span>Business Names</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const frames = [
+  'Our mission at {company} is to {what} for {who}, empowering them to {impact}.',
+  '{company} exists to {what}. We serve {who} and we are driven by a belief that we can {impact}.',
+  'At {company}, our purpose is simple: to {what}. We do this for {who}, because we believe the world is better when we {impact}.',
+  'We are {company} — and we believe that {who} deserve better. Our mission is to {what} and, in doing so, help {impact}.',
+  '{company} is on a mission to {what}. Every day, we serve {who} with the goal of helping {impact}.',
+];
+function generate() {
+  const company = document.getElementById('company').value.trim() || 'Our Company';
+  const what = document.getElementById('what').value.trim() || 'deliver exceptional value';
+  const who = document.getElementById('who').value.trim() || 'everyone we serve';
+  const impact = document.getElementById('impact').value.trim() || 'make a meaningful difference';
+  const template = pickRandom(frames,1)[0];
+  const statement = template.replace(/{company}/g,company).replace(/{what}/g,what).replace(/{who}/g,who).replace(/{impact}/g,impact);
+  document.getElementById('output-text').textContent = statement;
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>

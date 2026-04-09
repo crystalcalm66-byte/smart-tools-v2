@@ -1,0 +1,175 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tweet Generator — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Generate engaging tweets instantly on any topic. Free AI tweet generator — get 10 tweet ideas in seconds, no sign-up required.">
+  <meta name="keywords" content="tweet generator, ai tweet generator free, twitter post generator, tweet ideas generator, twitter content generator">
+  <link rel="canonical" href="https://yourdomain.com/tools/tweet-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    .tweet-card{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg);padding:16px;margin-bottom:10px;cursor:pointer;transition:all .15s}
+    .tweet-card:hover{border-color:var(--accent);box-shadow:0 2px 12px rgba(42,92,255,.1)}
+    .tweet-text{font-size:15px;color:var(--text);line-height:1.6;margin-bottom:10px}
+    .tweet-footer{display:flex;align-items:center;justify-content:space-between}
+    .tweet-len{font-size:12px}
+    .tweet-copy{font-size:12px;color:var(--text-3)}
+   </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#social">Social</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#social">Social & Content</a><span>›</span><span>Tweet Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <h1>Tweet Generator</h1>
+    <p>Generate 10 engaging tweets on any topic in seconds. Choose your tone and get ready-to-post tweet ideas — with character count tracking built in.</p>
+  </header>
+
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group">
+        <label class="field-label" for="topic">Topic or idea</label>
+        <input type="text" id="topic" placeholder="e.g. productivity tips, AI news, morning routines, entrepreneurship…" maxlength="100">
+      </div>
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="tone">Tone</label>
+          <select id="tone">
+            <option value="informative" selected>Informative</option>
+            <option value="motivational">Motivational</option>
+            <option value="humorous">Humorous</option>
+            <option value="opinionated">Opinionated</option>
+            <option value="conversational">Conversational</option>
+          </select>
+        </div>
+        <div class="field-group" style="margin-bottom:0">
+          <label class="field-label" for="style">Format</label>
+          <select id="style">
+            <option value="mixed" selected>Mixed formats</option>
+            <option value="tips">Tips & advice</option>
+            <option value="questions">Questions</option>
+            <option value="statements">Bold statements</option>
+            <option value="threads">Thread starters</option>
+          </select>
+        </div>
+      </div>
+      <div class="btn-generate-wrap mt-16">
+        <button class="btn btn-primary" onclick="generate()">Generate Tweets</button>
+      </div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header">
+        <span class="output-label">10 TWEET IDEAS</span>
+        <button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button>
+      </div>
+      <div id="tweets-list"></div>
+    </div>
+  </div>
+
+  <div class="seo-section"><h2>Tips for writing tweets that perform</h2>
+    <p>The best tweets are concise, have a clear point, and inspire some form of engagement — a reply, retweet, or click. Start with a hook in the first line. Use numbers, contrasts, and surprising statements. Ask questions to spark replies. Don't cram hashtags everywhere — 1 or 2 relevant ones perform better than 10. Tweets under 100 characters often get more retweets than longer ones.</p>
+  </div>
+  <div class="seo-section"><h2>Related tools</h2>
+    <div class="related-grid">
+      <a href="hashtag-generator.html" class="related-card"><span class="related-icon">#️⃣</span>Hashtag Generator</a>
+      <a href="instagram-bio-generator.html" class="related-card"><span class="related-icon">📸</span>Instagram Bio</a>
+      <a href="email-subject-generator.html" class="related-card"><span class="related-icon">📧</span>Email Subjects</a>
+    </div>
+  </div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const tweetTemplates = {
+  informative: [
+    'Most people don\'t know this about {topic}: it completely changes how you think about it.',
+    'The fastest way to understand {topic}? Start with the basics, then go deep.',
+    'If you\'re new to {topic}, here are 3 things worth knowing right away:',
+    '{topic} is more important than most people realize. Here\'s why it matters in 2025.',
+    'A quick breakdown of {topic} for anyone trying to get started:',
+    'The misconception most people have about {topic} — and what\'s actually true.',
+    'Everything I\'ve learned about {topic} can be summed up in one idea:',
+  ],
+  motivational: [
+    'Every expert at {topic} was once a complete beginner. Start today.',
+    'Your relationship with {topic} changes the moment you decide to take it seriously.',
+    'The people who succeed at {topic} aren\'t smarter. They\'re more consistent.',
+    'Stop waiting for the perfect moment to start with {topic}. This is it.',
+    'One year from now, you\'ll wish you started {topic} today.',
+    'Progress with {topic} is rarely linear. Keep going anyway.',
+    'The best investment you can make right now? Learning more about {topic}.',
+  ],
+  humorous: [
+    'Me before understanding {topic}: confused. Me after: differently confused.',
+    '{topic} really said "let me rearrange your entire week" 😭',
+    'Nobody: ... {topic}: allow me to complicate everything you thought you knew.',
+    'Hot take: {topic} is just vibes with extra steps.',
+    'The three stages of {topic}: denial, confusion, mild competence.',
+    'Telling people you\'re into {topic} and watching their reactions is a sport.',
+    'Plot twist: {topic} was the friend we made along the way.',
+  ],
+  opinionated: [
+    'Unpopular opinion: most people approach {topic} completely wrong.',
+    'The problem with how we talk about {topic} is that nobody mentions the tradeoffs.',
+    'Hot take: {topic} is overhyped. Here\'s what actually matters.',
+    'We\'re asking the wrong questions about {topic}. The real question is:',
+    'The {topic} conversation needs more nuance. Let me share my take.',
+    'I\'ve changed my mind about {topic} three times. Here\'s where I\'ve landed.',
+    'Everyone talks about {topic} but almost nobody does the hard part.',
+  ],
+  conversational: [
+    'Anyone else find {topic} weirdly fascinating? Just me?',
+    'What\'s your honest take on {topic}? Asking for real.',
+    'Okay so I\'ve been going down a rabbit hole on {topic} and I have questions.',
+    'Can we talk about {topic} for a second? Because I think we\'re missing something.',
+    'Who else has completely changed their mind about {topic} recently?',
+    'I need to find more people who genuinely care about {topic}. Where are you?',
+    'The {topic} conversation I keep having that nobody seems tired of yet:',
+  ],
+};
+
+function generate() {
+  const topic = document.getElementById('topic').value.trim() || 'this idea';
+  const tone = document.getElementById('tone').value;
+  const style = document.getElementById('style').value;
+
+  const pool = tweetTemplates[tone] || tweetTemplates.informative;
+  const selected = shuffle(pool).slice(0, 10);
+  const tweets = selected.map(t => t.replace(/{topic}/g, topic));
+
+  const list = document.getElementById('tweets-list');
+  list.innerHTML = tweets.map(tweet => {
+    const len = tweet.length;
+    const over = len > 280;
+    const lenColor = over ? '#ef4444' : len > 240 ? '#d97706' : '#16a34a';
+    return `<div class="tweet-card" onclick="copyToClipboard('${tweet.replace(/'/g,"\\'")}', this)">
+      <div class="tweet-text">${tweet}</div>
+      <div class="tweet-footer">
+        <span class="tweet-len" style="color:${lenColor}">${len}/280</span>
+        <span class="tweet-copy">Click to copy</span>
+      </div>
+    </div>`;
+  }).join('');
+
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+document.getElementById('topic').addEventListener('keydown', e => { if(e.key==='Enter') generate(); });
+</script>
+</body></html>

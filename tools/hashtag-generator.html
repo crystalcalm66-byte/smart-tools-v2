@@ -1,0 +1,88 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hashtag Generator — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Generate the best hashtags for Instagram, TikTok, and Twitter instantly. Free hashtag generator — get 30 relevant hashtags sorted by reach. No sign-up required.">
+  <meta name="keywords" content="hashtag generator, instagram hashtag generator free, tiktok hashtag generator, twitter hashtag generator, ai hashtag generator">
+  <link rel="canonical" href="https://yourdomain.com/tools/hashtag-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <style>
+    .hashtag-item{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:7px 14px;font-size:14px;font-weight:500;color:var(--accent);cursor:pointer;transition:all .15s;display:inline-block;margin:3px}
+    .hashtag-item:hover{background:var(--accent-bg);border-color:var(--accent)}
+    .hashtag-item.copied{background:var(--green-bg);color:var(--green);border-color:#bbf7d0}
+   .group-label{font-size:11px;font-weight:700;color:var(--text-3);letter-spacing:.06em;text-transform:uppercase;margin:14px 0 8px;display:block}
+   </style>
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#social">Social</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#social">Social & Content</a><span>›</span><span>Hashtag Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header">
+    <h1>Hashtag Generator</h1>
+    <p>Generate perfectly targeted hashtags for Instagram, TikTok, and Twitter in one click. Sorted by reach size — mega, medium, and niche — for maximum post visibility.</p>
+  </header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-group"><label class="field-label" for="topic">Topic or keyword</label><input type="text" id="topic" placeholder="e.g. fitness motivation, travel photography, vegan recipes…" maxlength="60"></div>
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="platform">Platform</label><select id="platform"><option value="instagram" selected>Instagram</option><option value="tiktok">TikTok</option><option value="twitter">Twitter / X</option><option value="linkedin">LinkedIn</option></select></div>
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="niche">Category</label><select id="niche"><option value="fitness">Fitness & Health</option><option value="food">Food & Recipes</option><option value="travel">Travel</option><option value="fashion">Fashion & Style</option><option value="tech">Technology</option><option value="business">Business</option><option value="photography">Photography</option><option value="motivation">Motivation</option><option value="beauty">Beauty</option><option value="pets">Pets & Animals</option><option value="art">Art & Design</option><option value="general" selected>General</option></select></div>
+      </div>
+      <div class="btn-generate-wrap mt-16"><button class="btn btn-primary" onclick="generate()">Generate Hashtags</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">YOUR HASHTAGS</span><div style="display:flex;gap:8px"><button class="btn btn-secondary" onclick="generate()">↺ Refresh</button><button class="btn btn-copy" id="copy-all-btn" onclick="copyAll()">Copy All</button></div></div>
+      <div id="output-tags"></div>
+      <p style="font-size:12px;color:var(--text-3);margin-top:12px">Click any hashtag to copy it individually.</p>
+    </div>
+  </div>
+  <div class="seo-section"><h2>How many hashtags should I use?</h2><p>On Instagram: 5–15 hashtags performing better than all 30. On TikTok: 3–5 highly relevant hashtags. On Twitter/X: 1–2 maximum. The key is relevance over volume — niche hashtags keep your post visible longer in a targeted community than generic mega-hashtags where it disappears in seconds.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="instagram-bio-generator.html" class="related-card"><span class="related-icon">📸</span>Instagram Bio</a><a href="tweet-generator.html" class="related-card"><span class="related-icon">🐦</span>Tweet Generator</a><a href="email-subject-generator.html" class="related-card"><span class="related-icon">📧</span>Email Subjects</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const TAGS={fitness:{mega:['#fitness','#workout','#gym','#fitnessmotivation','#health','#fit','#training','#exercise'],mid:['#fitlife','#gymlife','#fitnessjourney','#bodybuilding','#cardio','#personaltrainer','#healthylifestyle','#gains','#fitnesscommunity','#workoutmotivation'],niche:['#strengthtraining','#functionalfitness','#homeworkout','#fitgoals','#progressnotperfection','#sweateveryday']},food:{mega:['#food','#foodphotography','#foodie','#instafood','#cooking','#recipe','#homecooking','#yummy'],mid:['#foodblogger','#delicious','#easyrecipes','#foodlover','#dinnerideas','#mealprep','#healthyeating','#foodstagram','#quickmeals','#comfortfood'],niche:['#recipeshare','#homechef','#foodphotographer','#weeknightdinner','#plantbased','#wholefoods']},travel:{mega:['#travel','#wanderlust','#adventure','#travelgram','#explore','#traveling','#travelphotography','#vacation'],mid:['#travelblogger','#instatravel','#traveltheworld','#roadtrip','#backpacking','#traveler','#holiday','#traveladdict','#travelinspo','#solotravel'],niche:['#travelcommunity','#budgettravel','#traveltips','#digitalnomad','#hiddengemtravel','#sustainabletravel']},fashion:{mega:['#fashion','#style','#ootd','#outfitoftheday','#fashionblogger','#streetstyle','#outfit','#clothing'],mid:['#fashionista','#styleblogger','#instafashion','#fashionphotography','#lookbook','#styleinspo','#wiwt','#trending','#outfitpost','#stylepost'],niche:['#sustainablefashion','#slowfashion','#fashioncommunity','#capsulewardrobe','#vintagestyle','#thriftedstyle']},tech:{mega:['#tech','#technology','#coding','#programming','#developer','#software','#startup','#innovation'],mid:['#techblogger','#webdeveloper','#javascript','#python','#uidesign','#uxdesign','#ai','#machinelearning','#techstartup','#buildinpublic'],niche:['#techcommunity','#devlife','#codelife','#opentowork','#sideproject','#indiehacker']},business:{mega:['#business','#entrepreneur','#success','#marketing','#motivation','#entrepreneurship','#smallbusiness','#hustle'],mid:['#businessowner','#mindset','#leadership','#businesstips','#digitalmarketing','#startup','#personaldevelopment','#growthmindset','#b2b','#contentmarketing'],niche:['#businesscommunity','#solopreneur','#sidehustle','#womeninbusiness','#startuplife','#founderlife']},photography:{mega:['#photography','#photo','#photographer','#photooftheday','#picoftheday','#portrait','#landscape','#nature'],mid:['#photoblogger','#photographylovers','#streetphotography','#naturephotography','#blackandwhite','#lightroom','#goldenhour','#photographylife'],niche:['#photographycommunity','#urbanphotography','#documentaryphotography','#filmphotography','#portraitphotography','#landscapephotography']},motivation:{mega:['#motivation','#success','#mindset','#inspiration','#goals','#positivity','#quotes','#hustle'],mid:['#motivationalquotes','#successmindset','#personaldevelopment','#growthmindset','#dailymotivation','#selfimprovement','#lifequotes','#inspire'],niche:['#motivationdaily','#mondaymotivation','#levelup','#selfgrowth','#positivevibes','#mindsetmatters']},beauty:{mega:['#beauty','#makeup','#skincare','#cosmetics','#glam','#beautytips','#makeupblogger','#skincareaddict'],mid:['#beautyinfluencer','#makeupaddict','#grwm','#skincareroutine','#cleanbeauty','#makeuptutorial','#glowup','#beautycommunity'],niche:['#skincareobsessed','#crueltyfreebeauty','#naturalskincare','#glowingskin','#dermatology','#skincaretips']},pets:{mega:['#dogs','#cats','#pets','#dogstagram','#catstagram','#puppy','#dogsofinstagram','#catsofinstagram'],mid:['#doglife','#petlover','#petphotography','#rescuedog','#adoptdontshop','#doglover','#catlover','#kitten'],niche:['#petcommunity','#dogtraining','#petcare','#zoomies','#toebeans','#fluffydog']},art:{mega:['#art','#illustration','#drawing','#painting','#design','#artwork','#digitalart','#sketch'],mid:['#artblogger','#illustrator','#graphicdesign','#procreate','#artofinstagram','#contemporaryart','#abstractart','#uidesign'],niche:['#artcommunity','#artstagram','#sketchbook','#creativecommunity','#artprocess','#supportartists']},general:{mega:['#instagood','#photooftheday','#love','#trending','#viral','#fyp','#foryou','#explore'],mid:['#content','#creative','#share','#community','#daily','#lifestyle','#authentic','#creating'],niche:['#contentcreator','#smallcreator','#growyouraccount','#nichemarketing','#engagementrate','#socialmediatips']}};
+const PLATFORM_TIPS={instagram:'Best: 10–15 hashtags per post',tiktok:'Best: 3–5 focused hashtags',twitter:'Best: 1–2 hashtags maximum',linkedin:'Best: 3–5 professional hashtags'};
+function generate(){
+  const topic=document.getElementById('topic').value.trim();
+  const platform=document.getElementById('platform').value;
+  const niche=document.getElementById('niche').value;
+  const bank=TAGS[niche]||TAGS.general;
+  const topicTags=topic?topic.split(/[\s,]+/).filter(Boolean).map(w=>'#'+w.replace(/[^a-zA-Z0-9]/g,'').toLowerCase()).filter(t=>t.length>1):[];
+  const mega=shuffle([...bank.mega]).slice(0,8);
+  const mid=shuffle([...bank.mid]).slice(0,10);
+  const niche2=shuffle([...bank.niche]).slice(0,6);
+  const outputEl=document.getElementById('output-tags');
+  outputEl.innerHTML='';
+  if(topicTags.length){outputEl.innerHTML+=`<span class="group-label">Your topic (${topicTags.length})</span>`;topicTags.forEach(t=>outputEl.innerHTML+=pill(t));}
+  outputEl.innerHTML+=`<span class="group-label">High reach (${mega.length})</span>`;mega.forEach(t=>outputEl.innerHTML+=pill(t));
+  outputEl.innerHTML+=`<span class="group-label">Medium reach (${mid.length})</span>`;mid.forEach(t=>outputEl.innerHTML+=pill(t));
+  outputEl.innerHTML+=`<span class="group-label">Niche & targeted (${niche2.length})</span>`;niche2.forEach(t=>outputEl.innerHTML+=pill(t));
+  outputEl.innerHTML+=`<p style="font-size:12px;color:var(--text-3);margin-top:10px">${PLATFORM_TIPS[platform]||''}</p>`;
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+function pill(tag){return `<span class="hashtag-item" onclick="copyTag(this,'${tag}')">${tag}</span>`;}
+function copyTag(el,tag){navigator.clipboard.writeText(tag).then(()=>{el.classList.add('copied');const orig=el.textContent;el.textContent='✓';setTimeout(()=>{el.textContent=orig;el.classList.remove('copied');},1500);});}
+function copyAll(){const tags=[...document.querySelectorAll('.hashtag-item')].map(el=>el.textContent).join(' ');copyToClipboard(tags,document.getElementById('copy-all-btn'));}
+document.getElementById('topic').addEventListener('keydown',e=>{if(e.key==='Enter')generate();});
+</script>
+</body></html>

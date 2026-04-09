@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resignation Letter Generator — Free Tool | SmartTools</title>
+  <meta name="description" content="Write a professional resignation letter in minutes. Free resignation letter generator — graceful, polished, and ready to send. No sign-up required.">
+  <meta name="keywords" content="resignation letter generator, how to write resignation letter, resignation letter template free, two weeks notice letter generator">
+  <link rel="canonical" href="https://yourdomain.com/tools/resignation-letter-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#writing">Writing</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#writing">Writing Tools</a><span>›</span><span>Resignation Letter Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header"><h1>Resignation Letter Generator</h1><p>Write a professional, graceful resignation letter in under a minute. Leave on good terms and keep bridges intact.</p></header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="your-name">Your name</label><input type="text" id="your-name" placeholder="Your full name"></div>
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="manager">Manager's name</label><input type="text" id="manager" placeholder="e.g. John Smith"></div>
+      </div>
+      <div class="field-row mt-16">
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="company">Company name</label><input type="text" id="company" placeholder="e.g. Acme Corp"></div>
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="notice">Notice period</label><select id="notice"><option value="two weeks" selected>Two weeks</option><option value="one month">One month</option><option value="immediately">Immediate</option><option value="one week">One week</option></select></div>
+      </div>
+      <div class="field-group mt-16"><label class="field-label" for="reason">Reason (optional — leave blank for generic)</label><input type="text" id="reason" placeholder="e.g. pursuing a new opportunity, personal reasons, relocation…"></div>
+      <div class="field-group"><label class="field-label" for="tone">Tone</label><select id="tone"><option value="professional" selected>Professional & gracious</option><option value="warm">Warm & personal</option><option value="minimal">Minimal & direct</option></select></div>
+      <div class="btn-generate-wrap"><button class="btn btn-primary" onclick="generate()">Generate Resignation Letter</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">YOUR RESIGNATION LETTER</span><div style="display:flex;gap:8px"><button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button><button class="btn btn-copy" onclick="copyToClipboard(document.getElementById('output-text').textContent, this)">Copy</button></div></div>
+      <div class="output-content" id="output-text"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>Tips for resigning professionally</h2><p>Always resign in writing — an email or letter creates a clear record. Give appropriate notice (typically two weeks for most roles, more for senior positions). Express genuine gratitude for opportunities you had, even if the job wasn't perfect. Offer to help with the transition. Never badmouth colleagues or the company in your letter — you'll likely need a reference.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="cover-letter-generator.html" class="related-card"><span class="related-icon">📋</span>Cover Letter</a><a href="apology-letter-generator.html" class="related-card"><span class="related-icon">💌</span>Apology Letter</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+function generate() {
+  const name = document.getElementById('your-name').value.trim() || '[Your Name]';
+  const manager = document.getElementById('manager').value.trim() || 'Sir/Madam';
+  const company = document.getElementById('company').value.trim() || 'the company';
+  const notice = document.getElementById('notice').value;
+  const reason = document.getElementById('reason').value.trim();
+  const tone = document.getElementById('tone').value;
+  const today = new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  const noticeLine = notice === 'immediately' ? 'I understand this is short notice and I apologise for any inconvenience caused. I am available immediately to help with the handover.' : `My last day of work will be ${notice} from today.`;
+  const reasonLine = reason ? `I have made this decision in order to ${reason}.` : 'This decision has not been made lightly, and I have given it careful consideration.';
+  const warmth = tone === 'warm' ? `\n\nWorking at ${company} has been a genuinely rewarding experience. I have learned a great deal and I am grateful for the relationships I have built here.` : tone === 'professional' ? `\n\nI am grateful for the opportunities ${company} has provided me during my time here, and I wish the team continued success.` : '';
+  const offer = tone === 'minimal' ? '' : '\n\nI am happy to assist with the transition in any way I can, including training my replacement or documenting my responsibilities.';
+  const letter = `${today}\n\nDear ${manager},\n\nI am writing to formally notify you of my resignation from my position at ${company}. ${noticeLine}\n\n${reasonLine}${warmth}${offer}\n\nThank you for the opportunity to be part of the team.\n\nYours sincerely,\n${name}`;
+  document.getElementById('output-text').textContent = letter;
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>

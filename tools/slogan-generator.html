@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Slogan Generator — Free AI Tool | SmartTools</title>
+  <meta name="description" content="Generate memorable brand slogans and taglines instantly. Free AI slogan generator — get 15 ideas for any brand or business. No sign-up required.">
+  <meta name="keywords" content="slogan generator, tagline generator, brand slogan generator ai free, business tagline generator, slogan maker">
+  <link rel="canonical" href="https://yourdomain.com/tools/slogan-generator.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap"></noscript>
+  <link rel="stylesheet" href="../css/shared.css">
+  <!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-NBGQ7RKXE5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-NBGQ7RKXE5');
+</script>
+</head>
+<body>
+<nav class="nav"><div class="nav-inner"><a href="../index.html" class="logo">Smart<span class="logo-spark">Tools</span></a><ul class="nav-links"><li><a href="../index.html#business">Business</a></li></ul></div></nav>
+<div class="breadcrumb"><a href="../index.html">Home</a><span>›</span><a href="../index.html#business">Business Tools</a><span>›</span><span>Slogan Generator</span></div>
+<main class="tool-page">
+  <header class="tool-header"><h1>Slogan Generator</h1><p>Generate memorable, catchy brand slogans and taglines in seconds. Enter your brand name and what you do, and get 15 unique slogan ideas instantly.</p></header>
+  <div class="tool-box">
+    <div class="tool-box-inner">
+      <div class="field-row">
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="brand">Brand or company name</label><input type="text" id="brand" placeholder="e.g. SwiftClean, NovaTech, PureLeaf…" maxlength="40"></div>
+        <div class="field-group" style="margin-bottom:0"><label class="field-label" for="industry">Industry</label><select id="industry"><option value="tech">Technology</option><option value="food">Food & Drink</option><option value="health">Health & Wellness</option><option value="finance">Finance</option><option value="fashion">Fashion</option><option value="cleaning">Cleaning / Home</option><option value="education">Education</option><option value="general" selected>General</option></select></div>
+      </div>
+      <div class="field-group mt-16"><label class="field-label" for="keywords">What makes you different? (optional)</label><input type="text" id="keywords" placeholder="e.g. fast, affordable, eco-friendly, premium, trusted…" maxlength="80"></div>
+      <div class="btn-generate-wrap mt-16"><button class="btn btn-primary" onclick="generate()">Generate Slogans</button></div>
+    </div>
+    <div class="output-area hidden" id="output-area">
+      <div class="output-header"><span class="output-label">15 SLOGAN IDEAS</span><div style="display:flex;gap:8px"><button class="btn btn-secondary" onclick="generate()">↺ Regenerate</button></div></div>
+      <div class="output-grid" id="slogans-list"></div>
+    </div>
+  </div>
+  <div class="seo-section"><h2>What makes a memorable slogan?</h2><p>The best brand slogans are short (under 8 words), easy to say aloud, and capture the brand's core promise in a memorable way. They use rhythm, alliteration, or a unexpected word to stick in the mind. Think: "Just Do It", "Think Different", "Have a Break". The slogan should work without the brand name attached.</p></div>
+  <div class="seo-section"><h2>Related tools</h2><div class="related-grid"><a href="business-name-generator.html" class="related-card"><span class="related-icon">🏢</span>Business Names</a><a href="mission-statement-generator.html" class="related-card"><span class="related-icon">🎯</span>Mission Statement</a></div></div>
+</main>
+<footer><div class="footer-inner"><div class="footer-logo">Smart<em>Tools</em></div><div class="footer-links"><a href="../index.html">Home</a><a href="../resources.html">Resources</a><a href="../privacy.html">Privacy</a></div><p>© 2025 SmartTools</p></div></footer>
+<script src="../js/shared.js" defer></script>
+<script>
+const patterns = [
+  '{brand}: {kw} made easy.',
+  'The {kw} choice. {brand}.',
+  'Built for {kw}. Built for you.',
+  '{brand} — where {kw} meets excellence.',
+  'Less talk. More {kw}. {brand}.',
+  'Your {kw} starts here.',
+  '{brand}: because {kw} matters.',
+  'The smarter way to {kw}.',
+  '{kw}, delivered. {brand}.',
+  'Do more. Spend less. {brand}.',
+  '{brand} — redefining {kw}.',
+  'Trusted {kw} for everyone.',
+  '{kw} at its finest.',
+  'The {kw} you deserve.',
+  'Simply better {kw}.',
+  'Think {kw}. Think {brand}.',
+  '{brand}: one step ahead.',
+  'Excellence in every {kw}.',
+  'Make {kw} effortless.',
+  'Raise your {kw} game.',
+];
+const kwMap = {tech:['innovation','performance','technology','digital','solutions'],food:['flavour','freshness','taste','quality','nourishment'],health:['wellness','vitality','health','balance','living'],finance:['growth','wealth','security','returns','success'],fashion:['style','elegance','fashion','design','look'],cleaning:['cleanliness','hygiene','sparkle','freshness','care'],education:['learning','knowledge','potential','growth','minds'],general:['quality','service','results','experience','value']};
+function generate() {
+  const brand = document.getElementById('brand').value.trim() || 'Your Brand';
+  const industry = document.getElementById('industry').value;
+  const extra = document.getElementById('keywords').value.trim();
+  const kwPool = [...(kwMap[industry]||kwMap.general), ...(extra ? extra.split(',').map(k=>k.trim().toLowerCase()) : [])];
+  const selected = shuffle(patterns).slice(0,15);
+  const slogans = selected.map(p => p.replace(/{brand}/g, brand).replace(/{kw}/g, pickRandom(kwPool,1)[0]));
+  document.getElementById('slogans-list').innerHTML = slogans.map(s =>
+    `<div class="output-item" onclick="copyToClipboard('${s.replace(/'/g,"\\'")}',this)"><span class="output-item-text">${s}</span><span class="output-item-copy">copy</span></div>`
+  ).join('');
+  document.getElementById('output-area').classList.remove('hidden');
+  document.getElementById('output-area').scrollIntoView({behavior:'smooth',block:'nearest'});
+}
+</script>
+</body></html>
