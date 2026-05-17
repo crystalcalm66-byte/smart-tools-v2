@@ -1,36 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yourdomain.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://yourdomain.com/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://yourdomain.com/privacy.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
-  <url><loc>https://yourdomain.com/resources.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://yourdomain.com/resources/free-cover-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/resources/social-hashtag-guide.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://yourdomain.com/resources-feed.json</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://yourdomain.com/resources-feed.rss</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/about.html</loc><changefreq>monthly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/privacy.html</loc><changefreq>monthly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/resources.html</loc><changefreq>weekly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/resources/free-cover-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/resources/social-hashtag-guide.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/resources-feed.json</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/resources-feed.rss</loc><changefreq>weekly</changefreq><priority>0.4</priority></url>
   <!-- Writing Tools -->
-  <url><loc>https://yourdomain.com/tools/word-counter.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/readability-scorer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/case-converter.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/lorem-ipsum-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/paragraph-rewriter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/apology-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/resignation-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/cover-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/word-counter.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/readability-scorer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/case-converter.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/lorem-ipsum-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/paragraph-rewriter.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/apology-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/resignation-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/cover-letter-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <!-- Social & Content -->
-  <url><loc>https://yourdomain.com/tools/hashtag-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/instagram-bio-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/tweet-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/email-subject-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/product-description-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/cold-email-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/hashtag-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/instagram-bio-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/tweet-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/email-subject-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/product-description-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/cold-email-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <!-- Business -->
-  <url><loc>https://yourdomain.com/tools/business-name-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/slogan-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/mission-statement-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://yourdomain.com/tools/password-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/business-name-generator.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/slogan-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/mission-statement-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/password-generator.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <!-- AI Tools -->
-  <url><loc>https://yourdomain.com/tools/text-summarizer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/sentiment-analyzer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://yourdomain.com/tools/language-detector.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/text-summarizer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/sentiment-analyzer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://smart-tools-v2.netlify.app/tools/language-detector.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
+
